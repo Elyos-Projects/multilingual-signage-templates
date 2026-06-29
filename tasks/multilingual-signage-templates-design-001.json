@@ -1,0 +1,34 @@
+{
+  "id": "multilingual-signage-templates-design-001",
+  "title": "Author accessible signage design system & style guide v1",
+  "project": "multilingual-signage-templates",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "language", "health", "education", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Free clinics, emergency/refugee shelters, and under-resourced schools serve people who often do not read the local language well and frequently default to handwritten, single-language signs because they have no designer, translator, or print budget. Before any signage is produced at scale, the project needs one versioned design system so that templates from many parallel AI sessions are consistent, accessible, printable on an office printer, and correct across left-to-right, right-to-left, and complex scripts.",
+  "objective": "Write and publish version 1 of the accessible signage design system and style guide that every content, translation, and rendering task will follow.",
+  "acceptanceCriteria": [
+    "Defines a type scale with a minimum printed size, an approved open-typeface set (e.g. Noto / SIL OFL), and a contrast rule (>=4.5:1 body, >=3:1 large text) against background.",
+    "Defines plain-language rules (short, imperative, concrete) and a reading-level ceiling for source content.",
+    "Defines pictogram usage rules (when required, meaning over decoration, abstract/generic figures only, open license only).",
+    "Covers right-to-left and complex-script layout rules (direction, mirroring, line-breaking, joining).",
+    "Specifies A4 and US-Letter, and colour and grayscale/low-ink variants, as hard requirements for every template.",
+    "Is published, versioned, and licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "C:\\code\\elyos\\planning\\projects\\multilingual-signage-templates\\PLAN.md",
+    "WCAG 2.x contrast (1.4.3/1.4.11) and text-alternative (1.1.1) principles",
+    "ISO 7001 public-information symbols (symbol concepts)",
+    "SIL Open Font License and the Noto font family"
+  ],
+  "output": "A versioned design-system document (design-system/style-guide.md), CC-BY-4.0, covering typography and minimum size, contrast, plain language and reading level, pictogram usage, RTL/complex-script layout, and the A4/Letter + colour/grayscale variant requirements.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}
