@@ -1,0 +1,34 @@
+{
+  "id": "multilingual-signage-templates-research-003",
+  "title": "Beneficiary comprehension testing across >=3 partner sites",
+  "project": "multilingual-signage-templates",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "humanitarian", "language", "accessibility"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "A sign is not shipped until it is deployed and understood. After the M0 baseline check at one partner site, M2 expands measurement to at least 3 sites to confirm that comprehension holds across contexts, communities, and language mixes. Results are anonymous and aggregate (pass/total per sign/language/site/date); no personal data is collected. Failures are fed back to content and design — a failing sign is revised, not left deployed.",
+  "objective": "Run at least one comprehension check per partner site across at least 3 sites, covering deployed safety/wayfinding signs with at least 5 target readers per sign, and feed results back to the improvement loop.",
+  "acceptanceCriteria": [
+    "At least 1 comprehension check run at each of at least 3 confirmed partner sites.",
+    "At least 5 target readers per deployed safety/wayfinding sign per site per language; pass = correct meaning stated with no safety-relevant misreading.",
+    "Results recorded anonymously: aggregate pass/total per sign/language/site/date; no personal data.",
+    "At least 90% pass rate on deployed safety/wayfinding signs; any failing sign flagged for revision and not left deployed.",
+    "Low-literacy readers included where relevant to the site's population.",
+    "Findings compiled and fed back to content/design improvement loop; summary report published."
+  ],
+  "resources": [
+    "multilingual-signage-templates-deploy-001 (M0 baseline comprehension check method)",
+    "multilingual-signage-templates-batch-001 (M1 full library run)",
+    "PLAN.md comprehension-check method section",
+    "PLAN.md Success metrics table"
+  ],
+  "output": "A comprehension-check summary report (docs/comprehension-results-m2.md) with anonymous aggregate results per sign/language/site/date, failures flagged, and improvement recommendations; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-translate-002",
+  "title": "Add >=3 languages incl >=1 RTL + >=1 complex script across the library",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["language", "accessibility", "humanitarian", "open-culture"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "After the M1 pipeline is proven at batch scale, M2 expands language coverage to reach more communities. Adding at least one RTL language (e.g. Arabic, Urdu, or Farsi) and at least one complex script (e.g. Devanagari, Bengali, or Thai) ensures that the shaping and rendering pipeline continues to work correctly as new scripts are added. Every new language must go through native-speaker review before any rendered output ships.",
+  "objective": "Add at least 3 new languages to the sign library, including at least 1 RTL and at least 1 complex script, all native-speaker reviewed and confirmed correct in rendered form.",
+  "acceptanceCriteria": [
+    "At least 3 new languages added to the catalog, including at least 1 RTL and at least 1 complex script.",
+    "All translations native-speaker reviewed; meaning-changing errors fixed before sign-off — none ship.",
+    "For each RTL/complex-script language, a native reader confirms the rendered output (shaping, joining, line-breaking) is correct.",
+    "Glossary/translation memory updated; cross-sign term consistency maintained across all new language entries.",
+    "All new catalog files committed via PR; licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-batch-001 (M1 first repeatable run — baseline library)",
+    "multilingual-signage-templates-doc-001 (translation + native-review workflow)",
+    "multilingual-signage-templates-research-001 (script-coverage matrix, cleared fonts)"
+  ],
+  "output": "Updated message catalog files (catalog/<lang>/*.json) for each new language, native-speaker reviewed and signed off; glossary/TM updated; all files licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "multilingual-signage-templates-render-001",
+  "title": "Hand-render cold-start set to print-ready PDF+SVG (A4+Letter, colour+grayscale)",
+  "project": "multilingual-signage-templates",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "language", "design", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Before the automated rendering toolchain (M1) is built, the cold-start set must be hand-rendered to prove the pipeline end-to-end and to identify any shaping, contrast, or layout problems with real content in multiple scripts. All output must meet the design system accessibility requirements and pass both automated a11y checks and human render-fidelity review.",
+  "objective": "Hand-render the complete cold-start sign set (all signs, all translated languages) to print-ready PDF and editable SVG in all required variants: A4 and US-Letter, colour and grayscale/low-ink.",
+  "acceptanceCriteria": [
+    "Every sign in the cold-start set rendered to print-ready PDF in A4 and US-Letter formats, both colour and grayscale/low-ink variants.",
+    "Editable SVG source produced alongside each PDF.",
+    "RTL and complex-script signs rendered with correct shaping, joining, and line-breaking, confirmed by a native-speaker reviewer.",
+    "All rendered output passes automated a11y linter checks (contrast >=4.5:1 body, min type size, approved typeface, reading level, required pictogram).",
+    "Human render-fidelity check confirms no clipped glyphs, broken shaping, or off-page text in any variant.",
+    "An ATTRIBUTIONS file included per output bundle; zero non-open assets used.",
+    "Output committed via PR with diff-reviewable changes."
+  ],
+  "resources": [
+    "multilingual-signage-templates-translate-001 (translated catalogs)",
+    "multilingual-signage-templates-data-001 (schema)",
+    "multilingual-signage-templates-design-001 (style guide)",
+    "multilingual-signage-templates-research-001 (cleared fonts/pictograms)"
+  ],
+  "output": "Print-ready PDF and editable SVG files in dist/ for each sign x language x paper x ink combination, with ATTRIBUTIONS bundle per sign; committed via PR; CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "multilingual-signage-templates-content-002",
+  "title": "Expand sign categories (safety/public-health from official sources)",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "accessibility", "language", "humanitarian"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The cold-start set covers the minimum viable sign categories. M2 expands the library to include additional safety and public-health signs drawn faithfully from official sources (WHO, national/regional health authorities, recognised humanitarian standards). Because these signs communicate health and safety guidance to vulnerable populations, the content risk tier is medium: every paraphrase must be checked against its cited official source by a content reviewer, and the source and retrieval date must be recorded per sign.",
+  "objective": "Author and publish an expanded set of safety/public-health sign content, faithfully paraphrasing official sources, with source citations recorded and content reviewer sign-off, extending the library beyond the cold-start set.",
+  "acceptanceCriteria": [
+    "Each new sign paraphrases an explicitly cited official source (WHO, national/regional health authority, or recognised humanitarian standard); source URL and retrieval date recorded per sign.",
+    "Content reviewer confirms each paraphrase is faithful to the cited source, plain-language compliant, and neutral (no invented guidance, no editorialisation).",
+    "New signs follow the design system plain-language rules (short, imperative, concrete, reading-level ceiling).",
+    "New source-language sign content committed to content/ directory, structured per the sign-spec schema.",
+    "No partisan, proselytising, or legal/medical-advice content included; any legal/medical item is held and flagged for the high-risk gate.",
+    "All content licensed CC-BY-4.0 with provenance recorded."
+  ],
+  "resources": [
+    "multilingual-signage-templates-content-001 (cold-start source sign set)",
+    "multilingual-signage-templates-doc-001 (translation + review workflow)",
+    "multilingual-signage-templates-data-001 (sign-spec schema)",
+    "multilingual-signage-templates-design-001 (plain-language and style rules)",
+    "WHO public health guidance (official sources)",
+    "PLAN.md Quality, review & risk gates section"
+  ],
+  "output": "Expanded source-language sign content files in content/, each with a source citation, structured per the sign-spec schema; content review sign-off recorded; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

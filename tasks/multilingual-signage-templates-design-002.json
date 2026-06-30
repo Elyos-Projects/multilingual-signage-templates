@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-design-002",
+  "title": "Braille / tactile signage specification",
+  "project": "multilingual-signage-templates",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["accessibility", "language", "design", "open-culture"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Visual signage excludes blind and low-vision users. A Braille/tactile extension to the signage system would make the library meaningful for those users, but the technical requirements (Braille cell dimensions, tactile character heights, substrate/mounting constraints) are distinct enough from the print-visual pipeline that this may be better treated as a sibling project or a clearly scoped extension milestone. This task investigates requirements and produces a specification (or a scoping recommendation), keeping the accessibility bar high.",
+  "objective": "Produce a specification (or scoped feasibility document) for Braille and tactile signage extensions to the multilingual signage system, covering Braille translation, tactile layout requirements, and production/substrate guidance for non-designers.",
+  "acceptanceCriteria": [
+    "Covers Braille grade selection (Grade 1 vs Grade 2), translation approach, and open Braille translation tools for each supported language.",
+    "Specifies tactile layout requirements: character cell dimensions, minimum spacing, raised-character height and contrast, co-location with visual sign.",
+    "Addresses substrate and production constraints (materials, mounting) relevant to free clinics/shelters/schools with limited budgets.",
+    "Recommends whether Braille/tactile is in-scope for this project or better as a sibling project, with rationale.",
+    "Published in the repo (docs/braille-tactile-spec.md) and licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-design-001 (visual design system)",
+    "ADA/ISO Braille signage standards (publicly available guidance)",
+    "Liblouis open-source Braille translation library"
+  ],
+  "output": "A Braille/tactile signage specification or scoping document (docs/braille-tactile-spec.md), licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

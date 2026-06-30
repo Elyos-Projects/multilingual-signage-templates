@@ -1,0 +1,31 @@
+{
+  "id": "multilingual-signage-templates-doc-001",
+  "title": "Translation + native-review workflow + glossary/TM + reviewer checklist",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["language", "accessibility", "open-culture"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The translate-001 cold-start translation proved that native review is non-negotiable, but the process was informal. To scale to >=20 templates x >=3 languages in M1 and beyond, the workflow must be documented so that new native reviewers can onboard quickly, the glossary/TM is maintained consistently, and reviewer checklists make safety-relevant error catching reproducible.",
+  "objective": "Document the end-to-end translation and native-review workflow, including the shared glossary/TM structure, the reviewer onboarding checklist, and the sign-off gate for safety-relevant errors.",
+  "acceptanceCriteria": [
+    "Documents the end-to-end translation workflow: source content -> translation submission -> native-speaker review -> safety/meaning check -> sign-off -> catalog update.",
+    "Includes a reviewer checklist covering meaning accuracy, register/tone, cultural appropriateness, safety-relevant errors (block ship), and — for RTL/complex scripts — rendered output confirmation (shaping, joining, line-breaking).",
+    "Defines the shared glossary/TM structure and how translators and reviewers add terms to maintain cross-sign consistency.",
+    "Provides a reviewer onboarding guide so at least 2 native reviewers per new language can be brought up to speed.",
+    "Licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-translate-001 (cold-start translation experience)",
+    "PLAN.md Quality, review & risk gates section"
+  ],
+  "output": "A translation and native-review workflow document (docs/translation-workflow.md) and reviewer checklist (docs/reviewer-checklist.md), plus glossary/TM structure definition (catalog/glossary/README.md); CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

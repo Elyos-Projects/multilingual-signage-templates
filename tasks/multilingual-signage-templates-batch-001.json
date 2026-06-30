@@ -1,0 +1,35 @@
+{
+  "id": "multilingual-signage-templates-batch-001",
+  "title": "First repeatable library run: >=20 templates x >=3 languages through the pipeline",
+  "project": "multilingual-signage-templates",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["language", "accessibility", "open-culture", "design"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The M1 toolchain and a11y linter are only proven when they handle a real batch of diverse templates. This task drives at least 20 templates through the full pipeline — clearance, translation, native review, render, a11y check — covering at least 3 languages and all sign categories. It is the first repeatable library run and validates that the pipeline is production-ready.",
+  "objective": "Run at least 20 templates in at least 3 languages through the complete clearance -> translation -> native-review -> render -> a11y/render-check pipeline, measuring translation-correction rate and confirming 100% a11y pass.",
+  "acceptanceCriteria": [
+    "At least 20 templates across wayfinding, operational, and safety/public-health categories processed through the full pipeline.",
+    "At least 3 languages covered, with at least 1 RTL or complex script.",
+    "All translations native-speaker reviewed; meaning-changing errors = 0 at ship.",
+    "100% of outputs pass the automated a11y linter and render-fidelity checks in all paper and ink variants.",
+    "Zero license/provenance violations: every font, pictogram, and source citation cleared.",
+    "Translation-correction rate measured and recorded; trend data establishes a baseline.",
+    "All outputs committed via PR with ATTRIBUTIONS bundles."
+  ],
+  "resources": [
+    "multilingual-signage-templates-code-001 (rendering toolchain)",
+    "multilingual-signage-templates-code-002 (a11y linter)",
+    "multilingual-signage-templates-data-002 (pictogram catalog)",
+    "multilingual-signage-templates-doc-001 (translation workflow)"
+  ],
+  "output": "At least 20 rendered template sets (PDF + SVG per sign x language x paper x ink) in dist/, each with ATTRIBUTIONS, all passing a11y and render checks; committed via PR; CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

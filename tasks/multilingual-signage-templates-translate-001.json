@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-translate-001",
+  "title": "Translate + native-review cold-start set into >=2 languages (>=1 non-Latin/RTL)",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["language", "accessibility", "health", "humanitarian"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Machine translation alone is not sufficient for sign text that may guide people in high-stress situations. Every translation must be native-speaker reviewed before any sign can be rendered or deployed. The cold-start set must include at least one non-Latin or RTL script to prove that the shaping pipeline works from the start. A confidently wrong translation on a safety sign is worse than no sign.",
+  "objective": "Translate the cold-start source-language sign set into at least 2 target languages (including at least 1 non-Latin or RTL script), with each translation native-speaker reviewed and confirmed correct in rendered form.",
+  "acceptanceCriteria": [
+    "Every string in the cold-start set translated into at least 2 target languages, including at least 1 non-Latin or RTL script.",
+    "Each language is reviewed by a native speaker; safety-relevant or meaning-changing errors are fixed before sign-off — none ship.",
+    "For RTL/complex scripts, the reviewer confirms the rendered output (shaping, joining, line-breaking), not just the text.",
+    "Terms recorded into the shared glossary/translation memory for cross-sign consistency.",
+    "Translation entries added to the message catalog (catalog/) following the sign-spec schema."
+  ],
+  "resources": [
+    "multilingual-signage-templates-content-001 (source sign set)",
+    "multilingual-signage-templates-research-001 (cleared fonts, script-coverage matrix)",
+    "multilingual-signage-templates-data-001 (catalog schema)"
+  ],
+  "output": "Translated message catalog files (catalog/<lang>/*.json) for each target language, reviewed and signed off by a native speaker; shared glossary/TM updated; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

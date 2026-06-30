@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-data-003",
+  "title": "Quality metrics (comprehension pass, translation-correction rate, a11y pass) dashboard",
+  "project": "multilingual-signage-templates",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["data", "accessibility", "language", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Once the M1 pipeline is running at batch scale, the project needs a lightweight, maintainable dashboard to track the three headline quality metrics: comprehension pass rate (deployed and understood), translation-correction rate (errors found by native reviewers), and a11y/render pass rate. These metrics keep impact visible and enable the feedback loop — a sign that fails comprehension is revised, not left deployed. The dashboard consumes anonymised aggregate data only; no personal data.",
+  "objective": "Build and publish a quality metrics dashboard tracking comprehension pass rate, translation-correction rate, and a11y/render pass rate over time, fed by the batch pipeline and comprehension-check data.",
+  "acceptanceCriteria": [
+    "Dashboard tracks comprehension pass rate (per sign/language/site/date), translation-correction rate (strings edited before ship; meaning-changing errors → 0), and a11y/render pass rate (per template run).",
+    "Consumes anonymised aggregate data only; no personal data stored or displayed.",
+    "Data schema documented; input format stable enough for automated updates from the pipeline.",
+    "Published in the repo (e.g. docs/metrics/ or a static dashboard file); updated with each batch run.",
+    "Zero PII in any dashboard output or data file."
+  ],
+  "resources": [
+    "multilingual-signage-templates-batch-001 (M1 first repeatable run — pipeline metrics source)",
+    "multilingual-signage-templates-research-003 (comprehension check results)",
+    "PLAN.md Success metrics table"
+  ],
+  "output": "A quality metrics dataset (docs/metrics/quality-metrics.json or equivalent) and a static dashboard document (docs/metrics/dashboard.md), updated per batch run; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

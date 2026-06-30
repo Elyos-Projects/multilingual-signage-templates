@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-maint-001",
+  "title": "Maintenance: source-freshness, font/script/printer updates, outcome dashboard",
+  "project": "multilingual-signage-templates",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["accessibility", "language", "open-culture", "data"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Signage that references official safety/public-health sources can go stale when guidance changes. Fonts and pictogram sets also receive updates. This recurring maintenance task re-checks cited official sources against each deployed safety sign, updates the ATTRIBUTIONS bundle when font or pictogram versions change, keeps the renderer current, and updates the outcome-tracking dashboard. It is the sustainability mechanism that prevents the library from drifting out of date.",
+  "objective": "Run a maintenance cycle that re-checks all cited official sources for freshness, updates any stale safety sign content, refreshes font and pictogram provenance records, and publishes updated outcome dashboard data.",
+  "acceptanceCriteria": [
+    "Every cited official source for safety/public-health signs re-checked; any sign whose source has materially changed is flagged for re-authoring and held from deployment until updated.",
+    "ATTRIBUTIONS bundle updated to reflect any font or pictogram version changes; SPDX ids and retrieval dates refreshed.",
+    "Renderer and a11y linter dependencies reviewed; any breaking font/script/OS changes addressed and tested.",
+    "Outcome dashboard (deployed + understood counts per site/language) updated with current data.",
+    "All changes committed via PR with a changeset; CI passes."
+  ],
+  "resources": [
+    "multilingual-signage-templates-data-003 (quality metrics dashboard)",
+    "multilingual-signage-templates-research-001 (ATTRIBUTIONS bundle)",
+    "multilingual-signage-templates-code-001 (rendering toolchain)",
+    "PLAN.md Sustainability & maintenance section"
+  ],
+  "output": "An updated ATTRIBUTIONS bundle, refreshed safety-sign source citations, updated outcome dashboard, and any corrected sign content or toolchain patches committed via PR; MIT (tooling) / CC-BY-4.0 (content).",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

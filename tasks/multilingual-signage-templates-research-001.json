@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-research-001",
+  "title": "Clear open fonts + pictograms; build script-coverage matrix + ATTRIBUTIONS",
+  "project": "multilingual-signage-templates",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "language", "open-culture", "design"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Because signage templates redistribute embedded fonts and pictograms, every glyph and icon used must be verifiably open-licensed (OFL, Apache, CC0, CC-BY, or Public Domain) before use. Unknown or proprietary licenses are a hard exclusion — a sign that embeds a proprietary font or icon cannot be redistributed as CC-BY. The project also needs to know which open fonts cover which scripts (Latin, RTL Arabic/Urdu/Farsi, complex-script Devanagari/Bengali/Thai) before the design system is finalised.",
+  "objective": "Verify the open license of every candidate font and pictogram/icon, build a script-coverage matrix mapping scripts to cleared fonts, record all attributions, and produce the ATTRIBUTIONS file.",
+  "acceptanceCriteria": [
+    "Every candidate font verified as OFL/Apache/Public Domain; a script-coverage matrix maps each required script (Latin, RTL, complex) to one or more cleared fonts.",
+    "Every candidate pictogram/icon verified CC0/CC-BY or identified for in-project CC0/CC-BY contribution; traced proprietary art excluded.",
+    "An ATTRIBUTIONS file records per asset: SPDX-style license id, source URL, retrieval date, and required attribution string.",
+    "Unknown-license assets are excluded (not carried forward, not cached).",
+    "The cleared font and pictogram list is usable as the approved-asset list for the design system and renderer."
+  ],
+  "resources": [
+    "PLAN.md Data, licensing & compliance section",
+    "SIL Open Font License (OFL)",
+    "Noto font family (Google Fonts / SIL OFL)",
+    "CC0/CC-BY open pictogram sources (e.g. OCHA Humanitarian Icons, The Noun Project open collections)"
+  ],
+  "output": "An ATTRIBUTIONS file (assets/ATTRIBUTIONS.md) listing every cleared font and pictogram with SPDX license id, source URL, retrieval date, and attribution string; plus a script-coverage matrix document (docs/script-font-matrix.md); both CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}
