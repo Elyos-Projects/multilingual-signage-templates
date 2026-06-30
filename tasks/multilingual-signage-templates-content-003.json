@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-content-003",
+  "title": "ISO 7001 symbol-concept alignment notes for wayfinding set",
+  "project": "multilingual-signage-templates",
+  "type": "research",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["accessibility", "language", "design", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "ISO 7001 defines public-information symbol concepts — what a wayfinding or operational symbol is intended to mean — and these concepts are in the public domain. However, ISO 7001 does not freely license its specific graphic renderings. This task documents which ISO 7001 symbol concepts are relevant to the wayfinding sign set, aligns the project's open-licensed pictograms to those concepts, and records where open renditions fully cover a concept, partially cover it, or require an original contribution. This is symbol meaning alignment, not artwork tracing.",
+  "objective": "Produce alignment notes mapping ISO 7001 public-information symbol concepts to the project's open-licensed pictogram set, identifying coverage gaps and recommending original contributions where needed.",
+  "acceptanceCriteria": [
+    "Identifies all ISO 7001 symbol concepts relevant to the wayfinding and operational sign categories in scope.",
+    "Maps each concept to one or more open-licensed (CC0/CC-BY) pictograms from the cleared set, noting the degree of coverage.",
+    "Identifies gaps where no open rendition fully covers a concept and recommends either an open-source alternative or an original contribution.",
+    "Explicitly notes that ISO 7001 graphic renderings are not used — only concepts are referenced (no traced or reproduced proprietary artwork).",
+    "Published as an alignment reference (docs/iso7001-alignment.md) and licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-research-001 (cleared open pictogram set)",
+    "multilingual-signage-templates-data-002 (pictogram catalog mapped to sign types)",
+    "ISO 7001:2007 public-information symbols (concepts only; publicly available descriptions)"
+  ],
+  "output": "ISO 7001 symbol-concept alignment notes (docs/iso7001-alignment.md) mapping concepts to the cleared pictogram set and identifying gaps; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

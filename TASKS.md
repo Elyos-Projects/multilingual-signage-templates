@@ -213,6 +213,40 @@ reviewer rotation and source-freshness plan in effect.
 
 ---
 
+## Generated task index
+
+_Auto-generated 2026-06-29 by the Elyos task-decomposition agent. All 25 task files are in `tasks/` and pass schema validation._
+
+| File | Milestone | Title | Type | Deliverable | verifiedNeed |
+|---|---|---|---|---|---|
+| multilingual-signage-templates-design-001.json | M0 | Author accessible signage design system & style guide v1 | design-spec | document | true |
+| multilingual-signage-templates-data-001.json | M0 | Define sign-spec + message-catalog schema (incl. license/provenance fields) | data | dataset | true |
+| multilingual-signage-templates-research-001.json | M0 | Clear open fonts + pictograms; build script-coverage matrix + ATTRIBUTIONS | research | document | true |
+| multilingual-signage-templates-research-002.json | M0 | Secure >=1 deployment partner site (clinic/shelter/school) | research | document | false |
+| multilingual-signage-templates-content-001.json | M0 | Author cold-start source-language sign set (>=5 signs, plain-language, safety item sourced) | writing | document | false |
+| multilingual-signage-templates-translate-001.json | M0 | Translate + native-review cold-start set into >=2 languages (>=1 non-Latin/RTL) | writing | translation | false |
+| multilingual-signage-templates-render-001.json | M0 | Hand-render cold-start set to print-ready PDF+SVG (A4+Letter, colour+grayscale) | design-spec | pr | false |
+| multilingual-signage-templates-deploy-001.json | M0 | Print, deploy at partner site + run baseline comprehension check | maintenance | pr | false |
+| multilingual-signage-templates-code-001.json | M1 | Rendering toolchain (content+catalog+template → PDF/SVG, A4+Letter, colour+grayscale, RTL-aware) | code | pr | false |
+| multilingual-signage-templates-code-002.json | M1 | Automated a11y linter (contrast, min size, typeface, reading level, pictogram presence) | code | pr | false |
+| multilingual-signage-templates-data-002.json | M1 | Open pictogram set selection/contribution (CC0/CC-BY) mapped to sign types | design-spec | dataset | true |
+| multilingual-signage-templates-doc-001.json | M1 | Translation + native-review workflow + glossary/TM + reviewer checklist | writing | document | false |
+| multilingual-signage-templates-batch-001.json | M1 | First repeatable library run: >=20 templates x >=3 languages through the pipeline | design-spec | pr | false |
+| multilingual-signage-templates-translate-002.json | M2 | Add >=3 languages incl >=1 RTL + >=1 complex script across the library | writing | translation | false |
+| multilingual-signage-templates-content-002.json | M2 | Expand sign categories (safety/public-health from official sources) | writing | document | false |
+| multilingual-signage-templates-research-003.json | M2 | Beneficiary comprehension testing across >=3 partner sites | research | document | false |
+| multilingual-signage-templates-data-003.json | M2 | Quality metrics (comprehension pass, translation-correction rate, a11y pass) dashboard | data | dataset | false |
+| multilingual-signage-templates-research-004.json | M3 | Design high-risk content gate (legal/medical signage: expert sign-off, "not advice", jurisdiction-sourced) | research | document | true |
+| multilingual-signage-templates-maint-001.json | M3 | Maintenance: source-freshness, font/script/printer updates, outcome dashboard | maintenance | pr | false |
+| multilingual-signage-templates-design-002.json | Backlog | Braille / tactile signage specification | design-spec | document | true |
+| multilingual-signage-templates-code-003.json | Backlog | Web preview tool (offline, static) for filling + previewing signs | code | pr | true |
+| multilingual-signage-templates-doc-002.json | Backlog | Print + placement guide for non-designers (paper, scale, mounting) | writing | document | true |
+| multilingual-signage-templates-translate-003.json | Backlog | Per-language reviewer recruitment + onboarding pack | writing | document | true |
+| multilingual-signage-templates-content-003.json | Backlog | ISO 7001 symbol-concept alignment notes for wayfinding set | research | document | true |
+| multilingual-signage-templates-maint-002.json | Backlog | Toolchain maintenance vs font/renderer/OS changes | maintenance | pr | true |
+
+---
+
 ## Example task JSON
 
 Complete, schema-valid Task JSON for the first M0 task. `verifiedNeed` is `true` here: an accessible,

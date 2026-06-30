@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-maint-002",
+  "title": "Toolchain maintenance vs font/renderer/OS changes",
+  "project": "multilingual-signage-templates",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["accessibility", "language", "open-culture", "data"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Fonts, rendering engines, and operating system text stacks change over time. HarfBuzz shaping behaviour, Noto font updates, PDF renderer API changes, and OS-level script handling can all cause previously-passing renders to produce clipped glyphs, broken joining, or off-page text. Deterministic output (same inputs → identical output) means regressions are detectable via diff, but catching them requires running the full pipeline against updated dependencies and verifying all paper/ink/script/language variants still pass.",
+  "objective": "Run a toolchain maintenance cycle that updates and tests font, renderer, and OS-layer dependencies, confirms deterministic output and render fidelity across all paper/ink/script variants, and commits any fixes needed to restore the full test suite to green.",
+  "acceptanceCriteria": [
+    "All font, renderer, and OS-layer dependencies reviewed for updates; changelogs checked for breaking changes to shaping, PDF output, or API.",
+    "Updated dependencies pinned and tested; deterministic output confirmed (same inputs → byte-stable output before and after update, or delta explained).",
+    "All paper/ink/script/language variants re-verified for render fidelity: no clipped glyphs, broken shaping, or off-page text.",
+    "Automated a11y linter still passes all shipped templates after update.",
+    "All fixes committed via PR with a changeset; CI green; ATTRIBUTIONS updated for any changed font versions."
+  ],
+  "resources": [
+    "multilingual-signage-templates-code-001 (rendering toolchain)",
+    "multilingual-signage-templates-code-002 (a11y linter)",
+    "multilingual-signage-templates-research-001 (ATTRIBUTIONS bundle — font versions)",
+    "PLAN.md Sustainability & maintenance section"
+  ],
+  "output": "Updated toolchain dependencies, pinned and tested, with any render-fidelity fixes and a refreshed ATTRIBUTIONS bundle committed via PR; MIT-licensed.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "MIT"
+}

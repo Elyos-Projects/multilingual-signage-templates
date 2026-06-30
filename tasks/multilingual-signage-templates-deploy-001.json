@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-deploy-001",
+  "title": "Print, deploy at partner site + run baseline comprehension check",
+  "project": "multilingual-signage-templates",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "education", "humanitarian", "language", "accessibility"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "A template is not shipped until it is printed and deployed at a real partner site and confirmed understood by the intended readers. This task is blocked until at least one partner site is confirmed (research-002) and the cold-start set is rendered (render-001). The comprehension check is outcome measurement, not publication — the deed is done only when readers can correctly state what each deployed safety/wayfinding sign means.",
+  "objective": "Print and physically deploy the cold-start sign set at the confirmed partner site, then run a baseline comprehension check with target readers.",
+  "acceptanceCriteria": [
+    "At least 5 signs from the cold-start set printed and physically deployed at the confirmed partner site, all license-clean.",
+    "Baseline comprehension check run with at least 5 target readers per deployed safety/wayfinding sign; pass = correct meaning, no safety-relevant misreading.",
+    "Results recorded anonymously (aggregate pass/total per sign/language/site/date; no personal data collected or retained).",
+    "Any sign failing the comprehension check is flagged for revision and not left deployed in its current form.",
+    "Deployment and comprehension-check results recorded in a structured outcome document committed via PR."
+  ],
+  "resources": [
+    "multilingual-signage-templates-research-002 (confirmed partner site)",
+    "multilingual-signage-templates-render-001 (print-ready PDFs)",
+    "PLAN.md comprehension-check method section"
+  ],
+  "output": "A deployment outcome document (docs/deployment-outcomes.md) recording site, sign set deployed, languages, date, and anonymous comprehension-check results (pass/total per sign/language); committed via PR; CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

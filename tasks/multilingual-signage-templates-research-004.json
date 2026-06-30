@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-research-004",
+  "title": "Design high-risk content gate (legal/medical signage: expert sign-off, \"not advice\", jurisdiction-sourced)",
+  "project": "multilingual-signage-templates",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["health", "humanitarian", "language", "accessibility"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The default signage pipeline explicitly excludes legal-rights and medical-instruction content because such signs carry high risk of harm if wrong. Before any legal or medical sign can ever ship, a documented expert-gated path must be in place: a licensed attorney for legal content (per jurisdiction), a qualified clinician or public-health authority for medical content. This research task designs and documents that gate so reviewers and contributors know exactly what is required — and what happens when it is not met.",
+  "objective": "Design and document the high-risk content gate for legal-rights and medical-instruction signage, specifying credential requirements, sign-off workflow, 'informational, not advice' framing, jurisdiction-sourcing requirements, and the refuse-and-flag checklist.",
+  "acceptanceCriteria": [
+    "Defines the credential bar per content type: which licensed-attorney qualification (per jurisdiction) clears legal content; which clinician or public-health authority clears medical content.",
+    "Requires recorded expert sign-off before any high-risk sign ships, an 'informational, not [legal/medical] advice' statement on the sign face, and jurisdiction-sourced content.",
+    "Specifies that, absent recorded sign-off, the item is held or declined — never shipped.",
+    "Provides a refuse-and-flag checklist for contributors identifying out-of-scope or harmful requests.",
+    "At least 1 licensed attorney and 1 clinician recruited and named as reviewers before any high-risk sign may enter the pipeline.",
+    "Gate document published in the repo (docs/high-risk-gate.md) and referenced in the contributor workflow."
+  ],
+  "resources": [
+    "PLAN.md Quality, review & risk gates section",
+    "PLAN.md Refusal guardrails (CLAUDE.md §3)",
+    "PLAN.md Risks & mitigations table (legal/medical row)"
+  ],
+  "output": "A high-risk content gate document (docs/high-risk-gate.md) defining credential requirements, sign-off workflow, 'not advice' framing requirements, jurisdiction sourcing, and a refuse-and-flag checklist; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

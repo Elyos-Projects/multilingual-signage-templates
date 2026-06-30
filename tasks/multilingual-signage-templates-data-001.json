@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-data-001",
+  "title": "Define sign-spec + message-catalog schema (incl. license/provenance fields)",
+  "project": "multilingual-signage-templates",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "language", "open-culture", "data"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Before content, translations, or templates can be authored consistently, the project needs a stable, documented data model for signs and their multilingual message catalogs. This schema must capture all the information needed for rendering, license compliance, accessibility checking, and provenance tracking — including per-asset license/provenance fields so every font, pictogram, and source citation is recorded in the output bundle.",
+  "objective": "Define and publish the sign-spec and message-catalog schema (JSON/YAML format) used by all content, translation, rendering, and linting tasks, including explicit license and provenance fields per asset.",
+  "acceptanceCriteria": [
+    "Specifies all signId, category, riskTier, messageKey, fillableFields, pictogram, languages, typography, readingLevel, layout, provenance, outputs, and license fields as described in PLAN.md.",
+    "Includes SPDX-style license id, source URL, retrieval date, and attribution string fields for every font and pictogram asset.",
+    "Defines the fillableFields structure (key, label, type, maxLen) so non-designers cannot break layout or accessibility.",
+    "Covers per-language entries including script, directionality (ltr/rtl), reviewer, and review status.",
+    "Published as a versioned schema file in the repo with a README example; licensed CC-BY-4.0.",
+    "Applied to the cold-start sign set as a validation that the schema is complete and usable."
+  ],
+  "resources": [
+    "PLAN.md sign-spec data model section",
+    "multilingual-signage-templates-design-001 (style guide, once available)"
+  ],
+  "output": "A versioned schema file (e.g. catalog/sign-spec.schema.json) with documentation and a minimal worked example, licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

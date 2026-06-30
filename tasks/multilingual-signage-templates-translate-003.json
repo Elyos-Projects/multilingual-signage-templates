@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-translate-003",
+  "title": "Per-language reviewer recruitment + onboarding pack",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["language", "humanitarian", "accessibility", "open-culture"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Native-speaker review is the hardest bottleneck in the translation pipeline, especially for less-common or complex-script languages. Expanding to new languages requires recruiting and onboarding qualified reviewers before those language tracks can open. This task produces a recruiter-facing outreach template and a reviewer onboarding pack (what the role involves, the review checklist, the glossary/TM, how to flag errors, and how sign-off works) so that finding and activating new reviewers is a repeatable process rather than an ad-hoc effort.",
+  "objective": "Produce a per-language reviewer recruitment template and an onboarding pack that enables the maintainer to recruit, onboard, and activate native-speaker translation reviewers for new languages in a repeatable, documented way.",
+  "acceptanceCriteria": [
+    "Recruiter-facing outreach template covers: role description, time commitment, what native-speaker competency is required, how the review process works, and how to express interest.",
+    "Reviewer onboarding pack covers: translation review checklist (meaning, register, cultural appropriateness, safety-error escalation), how to use the glossary/TM, how to confirm rendered output for RTL/complex scripts, and how to record sign-off.",
+    "Pack references the shared glossary/TM and translation workflow (doc-001) so reviewers start with the right tools.",
+    "All materials written in plain English; designed to be translatable into the target language if needed.",
+    "Published in the repo (docs/reviewer-onboarding/) and licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-doc-001 (translation + native-review workflow)",
+    "multilingual-signage-templates-translate-001 (cold-start translation — established review process)",
+    "PLAN.md Governance, roles & stakeholders section"
+  ],
+  "output": "A reviewer recruitment template and onboarding pack (docs/reviewer-onboarding/), licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

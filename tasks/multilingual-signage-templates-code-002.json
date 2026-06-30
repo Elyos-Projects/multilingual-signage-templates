@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-code-002",
+  "title": "Automated a11y linter (contrast, min size, typeface, reading level, pictogram presence)",
+  "project": "multilingual-signage-templates",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "tooling", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "To prevent accessibility regressions from reaching deployed signs, every template must pass automated checks on contrast ratio, minimum type size, approved open typeface, plain-language reading level, and required pictogram presence before it can ship. The linter must run in CI and block ship on failure, catching problems early rather than at print time.",
+  "objective": "Build the automated a11y linter that enforces the design system accessibility constraints and blocks CI on failure.",
+  "acceptanceCriteria": [
+    "Fails any template that falls below the WCAG-aligned contrast ratio (>=4.5:1 body, >=3:1 large text), minimum type size, or uses an unapproved typeface.",
+    "Checks the plain-language reading-level ceiling for source content.",
+    "Fails any template missing a required pictogram for sign types that require one.",
+    "Checks the grayscale variant for legibility, not only the colour variant.",
+    "Runs in CI and blocks ship on failure; emits a human-readable report naming which checks failed.",
+    "TypeScript, ESM, pnpm workspaces; integrated via PR with changeset."
+  ],
+  "resources": [
+    "multilingual-signage-templates-design-001 (contrast, size, typeface, reading-level rules)",
+    "multilingual-signage-templates-data-001 (schema, pictogram fields)",
+    "WCAG 2.x 1.4.3/1.4.11 contrast principles"
+  ],
+  "output": "A11y linter in tools/ (TypeScript, ESM) wired into CI; produces a human-readable pass/fail report per template; MIT licensed.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

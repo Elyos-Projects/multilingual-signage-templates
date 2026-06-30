@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-doc-002",
+  "title": "Print + placement guide for non-designers (paper, scale, mounting)",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["accessibility", "language", "education", "humanitarian"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "A well-designed sign can still fail if printed at the wrong scale, on paper too thin to survive a wet wall, or placed where nobody can read it. Partner orgs — free clinics, shelters, schools — often have no designer on staff. A practical, plain-language guide covering paper weight, print settings, lamination options, mounting height, viewing distance, and basic placement guidance removes the last-mile barrier between downloading a template and getting a usable sign on the wall.",
+  "objective": "Write and publish a practical print and placement guide for non-designer staff at partner organisations, covering paper, print settings, lamination, mounting, and basic sign-placement principles.",
+  "acceptanceCriteria": [
+    "Covers paper weight and type recommendations (standard office paper, card stock, weatherproofing options) for indoor and sheltered-outdoor use.",
+    "Covers print settings: colour vs greyscale/low-ink mode, print scale (100%, no fit-to-page), A4 vs US-Letter selection.",
+    "Covers mounting height, viewing distance, and basic placement principles for wayfinding and operational signs in clinic/shelter/school contexts.",
+    "Written in plain language; readable by non-designers; no jargon; illustrated where helpful with open-license figures.",
+    "Published in the repo (docs/print-placement-guide.md) and licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-design-001 (design system — paper/ink variant requirements)",
+    "multilingual-signage-templates-render-001 (rendered A4+Letter, colour+grayscale outputs)",
+    "PLAN.md non-goals (no placement strategy consulting; basic guidance only)"
+  ],
+  "output": "A print and placement guide (docs/print-placement-guide.md), plain-language, licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "CC-BY-4.0"
+}

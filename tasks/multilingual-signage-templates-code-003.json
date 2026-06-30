@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-code-003",
+  "title": "Web preview tool (offline, static) for filling + previewing signs",
+  "project": "multilingual-signage-templates",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["accessibility", "language", "design", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Many partner orgs — free clinics, shelters, schools — cannot run a local build toolchain. A static, offline-capable web preview tool lets a non-designer fill in fillable fields (room name, hours, phone) and immediately see a live preview of the sign before downloading the final PDF. It must work without a server, without accounts, and without sending data anywhere (files-not-services principle). It must also preserve all layout, accessibility, and translation constraints so the org cannot accidentally break a sign.",
+  "objective": "Build a static, offline-capable web tool that lets non-designers fill in a sign template's fillable fields and preview the result, without breaking layout, accessibility, or translation, and without requiring a server or account.",
+  "acceptanceCriteria": [
+    "Runs entirely in the browser from a local HTML file or static file server; no server required; no telemetry or external requests.",
+    "Loads sign templates from the repo's catalog and renders a live preview of the filled sign.",
+    "Fillable fields respect maxLen and type constraints; layout, contrast, and translation are not breakable by user input.",
+    "Supports RTL and complex-script preview (correct shaping via HarfBuzz-class rendering in browser).",
+    "Produces a downloadable PDF or print-ready output consistent with the toolchain's output.",
+    "All code MIT-licensed; no proprietary dependencies; committed via PR with CI passing."
+  ],
+  "resources": [
+    "multilingual-signage-templates-code-001 (rendering toolchain — reuse shaping engine)",
+    "multilingual-signage-templates-data-001 (sign-spec schema — fillable field definitions)",
+    "PLAN.md non-goals (files-not-services; no SaaS, no accounts)"
+  ],
+  "output": "A static web preview tool (tools/preview/ or dist/preview/) committed via PR; MIT-licensed; no server dependency.",
+  "requestor": "jdev1977",
+  "verifiedNeed": true,
+  "outputLicense": "MIT"
+}

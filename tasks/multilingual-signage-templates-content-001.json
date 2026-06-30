@@ -1,0 +1,32 @@
+{
+  "id": "multilingual-signage-templates-content-001",
+  "title": "Author cold-start source-language sign set (>=5 signs, plain-language, safety item sourced)",
+  "project": "multilingual-signage-templates",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "language", "health", "education", "humanitarian"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The cold-start sign set is the first real content produced by the project and must exercise every path in the pipeline: wayfinding, operational, and safety/public-health categories; and at least one non-Latin or RTL script must be supportable (to prove shaping early). A set of trivial English-only text signs is explicitly disallowed — the set must prove the pipeline end-to-end.",
+  "objective": "Write the cold-start source-language (English) sign set of at least 5 signs spanning all required categories, following the design system plain-language rules, with the safety item faithfully paraphrasing an official source.",
+  "acceptanceCriteria": [
+    "Contains at least 5 signs: at least 2 wayfinding (e.g. Exit, Waiting Area), at least 2 operational (e.g. Wash Your Hands, Opening Hours), and at least 1 safety/public-health item paraphrasing an official source with the source and retrieval date recorded.",
+    "All signs follow the plain-language rules and reading-level ceiling from the design system (design-001).",
+    "All signs conform to the sign-spec schema fields (data-001) including fillableFields, messageKey, and sourceCitation for safety items.",
+    "Content is neutral, non-partisan, non-proselytising, and carries no personal data or images of identifiable individuals.",
+    "Licensed CC-BY-4.0."
+  ],
+  "resources": [
+    "multilingual-signage-templates-design-001 (style guide)",
+    "multilingual-signage-templates-data-001 (schema)",
+    "WHO and official public-health guidance (for safety item source citation)"
+  ],
+  "output": "Source-language sign content files (content/signs/*.json, one per sign) conforming to the sign-spec schema, with sourceCitation for the safety item; licensed CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "multilingual-signage-templates-data-002",
+  "title": "Open pictogram set selection/contribution (CC0/CC-BY) mapped to sign types",
+  "project": "multilingual-signage-templates",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["accessibility", "design", "open-culture", "language"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The design system requires pictograms for sign types where an icon is mandatory. Every pictogram must be CC0 or CC-BY (open license verified per research-001); ISO 7001 concepts guide symbol meaning but specific drawings must themselves be openly licensed — traced proprietary art is excluded. The project may select from existing CC0/CC-BY sets or contribute original CC0/CC-BY artwork.",
+  "objective": "Select or contribute an open-licensed (CC0/CC-BY) pictogram for each sign type in the cold-start and M1 library, map each pictogram to its sign type, and record provenance.",
+  "acceptanceCriteria": [
+    "At least one open (CC0/CC-BY) pictogram selected or contributed for each sign type that requires a pictogram per the design system.",
+    "Every pictogram has its license verified (CC0/CC-BY, cleared per research-001 criteria); no unclear-license or proprietary art included.",
+    "Pictograms are mapped to sign types in a structured catalog (assets/pictograms/index.json) with license id, source URL, and attribution string per entry.",
+    "Abstract/generic figures only; no images of identifiable individuals.",
+    "The pictogram set covers all sign types in the cold-start set and is extensible for M1 library expansion."
+  ],
+  "resources": [
+    "multilingual-signage-templates-research-001 (cleared pictogram sources)",
+    "multilingual-signage-templates-design-001 (pictogram usage rules)",
+    "ISO 7001 public-information symbol concepts (for meaning, not traced artwork)",
+    "PLAN.md adjacent projects: open-pictograms Elyos project"
+  ],
+  "output": "A pictogram catalog (assets/pictograms/) with each open-licensed symbol file and an index mapping sign type to pictogram id, license, source, and attribution; CC-BY-4.0 for catalog metadata, CC0/CC-BY for individual symbols per their source.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

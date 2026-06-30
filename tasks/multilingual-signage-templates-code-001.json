@@ -1,0 +1,34 @@
+{
+  "id": "multilingual-signage-templates-code-001",
+  "title": "Rendering toolchain (content+catalog+template -> PDF/SVG, A4+Letter, colour+grayscale, RTL-aware)",
+  "project": "multilingual-signage-templates",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["tooling", "accessibility", "language", "open-culture"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The M0 cold-start set was hand-rendered; M1 needs a deterministic, automated toolchain so every sign template can be rendered consistently, reviewed via diff, and extended without manual layout work. The toolchain must handle RTL and complex scripts correctly using HarfBuzz-class shaping, produce identical output for identical inputs, and embed only cleared open assets.",
+  "objective": "Build the rendering toolchain that takes content + message catalog + template and produces print-ready PDF (A4 and US-Letter, colour and grayscale) and editable SVG, with correct RTL and complex-script shaping.",
+  "acceptanceCriteria": [
+    "Composes content + catalog + template into print-ready PDF (A4 and US-Letter) and editable SVG in colour and grayscale/low-ink variants.",
+    "Uses HarfBuzz-class shaping with cleared open fonts; RTL and complex scripts render correctly.",
+    "Deterministic: identical inputs produce byte-stable output so changes diff cleanly.",
+    "Embeds only cleared assets; emits an ATTRIBUTIONS manifest per output; no secrets in logs.",
+    "Runs locally/offline (no third-party service dependency); TypeScript, ESM, pnpm workspaces.",
+    "Integrated into the repo build/CI pipeline; committed via PR with changeset for user-facing changes."
+  ],
+  "resources": [
+    "multilingual-signage-templates-data-001 (schema)",
+    "multilingual-signage-templates-research-001 (cleared assets)",
+    "PLAN.md Solution approach & architecture section",
+    "CLAUDE.md Engineering conventions"
+  ],
+  "output": "Rendering toolchain in tools/ (TypeScript, ESM), integrated into CI; produces deterministic PDF/SVG output for each sign x language x paper x ink combination; MIT licensed.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "multilingual-signage-templates-research-002",
+  "title": "Secure >=1 deployment partner site (clinic/shelter/school)",
+  "project": "multilingual-signage-templates",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["health", "education", "humanitarian", "language"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "No specific partner site — no named clinic, shelter, or school — has yet agreed to co-design, deploy, and allow measurement of outcomes. This is the critical M0 exit gate: nothing is printed or deployed until at least one site is confirmed willing to hang the signs and permit anonymous comprehension checks. Without a confirmed partner, the project risks producing signage with nowhere to deploy it.",
+  "objective": "Identify and confirm at least one named partner site (free/community clinic, emergency/refugee shelter, or under-resourced school) willing to deploy signs and permit anonymous beneficiary comprehension checks; produce the pre-engagement artifact.",
+  "acceptanceCriteria": [
+    "Evaluates candidate sites across sectors (clinic, shelter, school) and applies the PLAN.md decision tree to select the first to pursue.",
+    "Confirms at least one named site willing to deploy signs and permit anonymous beneficiary comprehension checks.",
+    "Produces a pre-engagement artifact recording the site name, sector, priority sign set, language mix, and agreement to host measurement.",
+    "States the time-box for this effort and the kill/pivot criteria if no site is secured within that window.",
+    "On success, the confirmed site's deployment tasks are updated to verifiedNeed=true."
+  ],
+  "resources": [
+    "PLAN.md Problem & beneficiaries section (partner gap)",
+    "PLAN.md Roadmap M0 section (kill/pivot criteria)"
+  ],
+  "output": "A partner-site confirmation document (docs/partner-engagement.md) recording the confirmed site name, sector, priority sign set, language mix, and measurement agreement; plus the time-box and kill/pivot statement; CC-BY-4.0.",
+  "requestor": "jdev1977",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
