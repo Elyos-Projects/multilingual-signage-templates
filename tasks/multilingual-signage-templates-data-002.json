@@ -24,7 +24,7 @@
     "multilingual-signage-templates-research-001 (cleared pictogram sources)",
     "multilingual-signage-templates-design-001 (pictogram usage rules)",
     "ISO 7001 public-information symbol concepts (for meaning, not traced artwork)",
-    "PLAN.md adjacent projects: open-pictograms Elyos project"
+    "PLAN.md adjacent projects: open-pictograms Hee-Lee Oss project"
   ],
   "output": "A pictogram catalog (assets/pictograms/) with each open-licensed symbol file and an index mapping sign type to pictogram id, license, source, and attribution; CC-BY-4.0 for catalog metadata, CC0/CC-BY for individual symbols per their source.",
   "requestor": "jdev1977",

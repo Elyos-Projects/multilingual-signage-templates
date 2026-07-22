@@ -231,7 +231,7 @@ with CLAUDE.md guardrails.
 
 - **`open-pictograms` (parallel, tight coupling)** — this project's curated, license-cleared,
   sign-type-mapped icon set (Material/AIGA/OCHA/UNHCR + any CC0 originals) is the natural seed for a
-  shared Elyos open-pictogram library. Resolves the plan's open question about contribute-vs-reuse:
+  shared Hee-Lee Oss open-pictogram library. Resolves the plan's open question about contribute-vs-reuse:
   *contribute the mapping + any gaps under CC0, reuse cleared upstream sets.*
 - **`vital-info-translations` / `emergency-phrasebooks` (parallel)** — share the message catalog,
   glossary/TM, and native-reviewer pool. Safety/public-health strings authored here feed both;
@@ -246,7 +246,7 @@ with CLAUDE.md guardrails.
 - **An MCP server (`signage-mcp`)** — expose tools like `render_sign(signId, lang, paper, ink)`,
   `lint_accessibility(template)`, `check_asset_license(assetId)`, `lookup_glossary(term, lang)`,
   and `match_pictogram(concept)` so any agent (Claude or otherwise) can generate/validate signs
-  through the agent-neutral core — fits the Elyos "tooling lives in `tools/`, no vendor lock-in"
+  through the agent-neutral core — fits the Hee-Lee Oss "tooling lives in `tools/`, no vendor lock-in"
   rule, with the renderer/linter as the backing implementation.
 
 ---

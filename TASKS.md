@@ -4,7 +4,7 @@
 
 Backlog for the `multilingual-signage-templates` good-deed project. Read alongside `PLAN.md` (same directory).
 
-## How these tasks map to Elyos
+## How these tasks map to Hee-Lee Oss
 
 Every task here becomes a **Task JSON** validated by `packages/schema/src/schemas.ts`. Field mapping:
 
@@ -215,7 +215,7 @@ reviewer rotation and source-freshness plan in effect.
 
 ## Generated task index
 
-_Auto-generated 2026-06-29 by the Elyos task-decomposition agent. All 25 task files are in `tasks/` and pass schema validation._
+_Auto-generated 2026-06-29 by the Hee-Lee Oss task-decomposition agent. All 25 task files are in `tasks/` and pass schema validation._
 
 | File | Milestone | Title | Type | Deliverable | verifiedNeed |
 |---|---|---|---|---|---|
@@ -279,7 +279,7 @@ until M0's partner is confirmed).
     "Is published, versioned, and licensed CC-BY-4.0."
   ],
   "resources": [
-    "C:\\code\\elyos\\planning\\projects\\multilingual-signage-templates\\PLAN.md",
+    "C:\\code\\hee-lee-oss\\planning\\projects\\multilingual-signage-templates\\PLAN.md",
     "WCAG 2.x contrast (1.4.3/1.4.11) and text-alternative (1.1.1) principles",
     "ISO 7001 public-information symbols (symbol concepts)",
     "SIL Open Font License and the Noto font family"

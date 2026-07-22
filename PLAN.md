@@ -28,7 +28,7 @@ comprehension checks with native and low-literacy readers, not by download count
 This project is **mostly low risk**, and that is exactly why it is easy to get wrong. Three hazards
 carry real weight and are gated, not assumed away: **(1) translation accuracy** — a confidently
 wrong translation on a safety sign is worse than no sign (every translation gets a native-speaker
-review; this lifts translated content to *medium* risk per the Elyos definition); **(2) font and
+review; this lifts translated content to *medium* risk per the Hee-Lee Oss definition); **(2) font and
 pictogram licensing** — a sign is a redistributable artifact, so every glyph and icon must be
 verifiably open/PD/CC, no exceptions; and **(3) high-stakes content** — any signage that states
 legal rights or medical instructions is escalated to **high risk** behind a credentialed-expert
@@ -166,7 +166,7 @@ any check does not ship.
 ## Solution approach & architecture
 
 This is a **content + design-system + tooling** project run in the **donated lane**: a human runs
-their own agent to draft content, translations, and templates; Elyos prepares the task workspace and
+their own agent to draft content, translations, and templates; Hee-Lee Oss prepares the task workspace and
 opens PRs. The CLI never runs an agent headless and never authenticates a coding agent.
 
 **Pipeline (per sign template)**
@@ -199,7 +199,7 @@ opens PRs. The CLI never runs an agent headless and never authenticates a coding
 - `catalog/` — per-language message catalogs (keyed strings) + the shared glossary / TM.
 - `assets/` — cleared open fonts and pictograms, each with a `LICENSE`/provenance record.
 - `templates/` — per-sign layout definitions (the editable source the renderer consumes).
-- `tools/` (Elyos-conformant — all rendering/build logic here, no vendor lock-in) — the renderer
+- `tools/` (Hee-Lee Oss-conformant — all rendering/build logic here, no vendor lock-in) — the renderer
   (content + catalog + template → PDF/SVG, A4+Letter, colour+grayscale) and the a11y linter.
 - `dist/` — generated print-ready PDFs + editable SVGs (the downloadable deliverable).
 - `docs/` — usage, printing, and placement guidance for non-designers.
@@ -423,9 +423,9 @@ sign × one language = one task**, drawn from a milestone-scoped batch.
 - **Rendering toolchain** — an HTML/CSS-to-PDF or SVG engine with HarfBuzz-class shaping (RTL/complex
   scripts) and deterministic output; runs locally/offline (no third-party service dependency).
 - **Reading-level / contrast libraries** — for the automated a11y linter (open-source).
-- **Elyos platform pieces** — `packages/cli` (task workspace + PR prep, donated lane), the Task schema
+- **Hee-Lee Oss platform pieces** — `packages/cli` (task workspace + PR prep, donated lane), the Task schema
   (`packages/schema`), and `tools/` for all build/render logic. The CLI never runs an agent headless.
-- **Adjacent Elyos projects** (reuse/overlap) — `open-pictograms` (icon set), `easy-read-plus` (plain
+- **Adjacent Hee-Lee Oss projects** (reuse/overlap) — `open-pictograms` (icon set), `easy-read-plus` (plain
   language), `emergency-phrasebooks` and `vital-info-translations` (safety content + translation),
   `translation-memory-commons` (shared glossary/TM), `open-accessible-fonts` (script/low-vision fonts).
 
@@ -458,7 +458,7 @@ sign × one language = one task**, drawn from a milestone-scoped batch.
 - **PII / privacy.** Templates carry placeholder fields only; no real personal data, no images of
   identifiable individuals. Comprehension checks are **anonymous and store no identifying data** —
   only an aggregate pass/total per sign/language/site/date. No human-subjects data is retained.
-- **Abuse / misuse prevention.** Refuse and flag (per Elyos guardrails): requests for partisan/
+- **Abuse / misuse prevention.** Refuse and flag (per Hee-Lee Oss guardrails): requests for partisan/
   proselytising/deceptive signage, for legal/medical content without the expert gate, for non-open
   assets, or for signage that would surveil, target, or expose individuals. No legal/medical claim
   ships without recorded credentialed sign-off and "not advice" framing.
@@ -467,7 +467,7 @@ sign × one language = one task**, drawn from a milestone-scoped batch.
 
 - **Post-delivery ownership.** Deployed signs are physical artifacts owned by the partner site; the
   open template library lives in the repo under CC-BY and is reusable indefinitely with no dependence
-  on Elyos staying online (files, not a service).
+  on Hee-Lee Oss staying online (files, not a service).
 - **Source freshness.** Safety/public-health signs carry their source + date; a recurring maintenance
   task re-checks cited official sources and re-versions signs when guidance changes.
 - **Toolchain maintenance.** The maintainer keeps fonts, pictogram sets, and the renderer current with
@@ -490,7 +490,7 @@ sign × one language = one task**, drawn from a milestone-scoped batch.
 - For **comprehension checks**, what minimum sample size and pass threshold per sign are credible
   without becoming burdensome human-subjects research?
 - Should the project **contribute its own open pictogram set** (CC0/CC-BY) or rely on an existing one,
-  and how does that relate to the `open-pictograms` Elyos project?
+  and how does that relate to the `open-pictograms` Hee-Lee Oss project?
 - Should **Braille/tactile** signage and **digital/dynamic** variants be in-scope later or split into
   sibling projects?
 - How is **fillable content** best constrained so non-designers cannot accidentally break
@@ -498,10 +498,10 @@ sign × one language = one task**, drawn from a milestone-scoped batch.
 
 ## References
 
-- `C:\code\elyos\CLAUDE.md` — Elyos work rules, lanes, quality bar, refusal guardrails.
-- `C:\code\elyos\docs\good-deed-definition.md` — good-deed criteria and risk tiers.
-- `C:\code\elyos\packages\schema\src\schemas.ts` — Task JSON schema.
-- `C:\code\elyos\planning\ROADMAP.md` — portfolio roadmap (this project: Track 4).
+- `C:\code\hee-lee-oss\CLAUDE.md` — Hee-Lee Oss work rules, lanes, quality bar, refusal guardrails.
+- `C:\code\hee-lee-oss\docs\good-deed-definition.md` — good-deed criteria and risk tiers.
+- `C:\code\hee-lee-oss\packages\schema\src\schemas.ts` — Task JSON schema.
+- `C:\code\hee-lee-oss\planning\ROADMAP.md` — portfolio roadmap (this project: Track 4).
 - WCAG 2.x — contrast (1.4.3/1.4.11) and text-alternative (1.1.1) principles applied to print.
 - ISO 7001 — public-information symbols (graphical symbol *concepts* for wayfinding).
 - SIL Open Font License (OFL) and the Noto font family — open, broad-script typefaces.
@@ -561,13 +561,13 @@ the body above. Each names the change and where it landed.
     a safety sign — not 6 easy English text signs (roadmap M0) — mirroring the exemplar's anti-trivial rule.
 17. **Deterministic rendering for reviewable diffs.** Same inputs → identical output, so reviewers can
     diff template changes (architecture, key decisions).
-18. **Reuse of adjacent Elyos projects called out.** `open-pictograms`, `easy-read-plus`,
+18. **Reuse of adjacent Hee-Lee Oss projects called out.** `open-pictograms`, `easy-read-plus`,
     `emergency-phrasebooks`/`vital-info-translations`, `translation-memory-commons`,
     `open-accessible-fonts` — avoids duplication and an icon-set fork (Dependencies).
 19. **Glossary / translation memory for cross-sign consistency.** Shared TM so "Exit" / "Registration"
     render identically across the whole library and languages (scope, catalog component, pipeline).
 20. **Offline, no-telemetry, files-not-services decision.** Explicitly no SaaS/accounts/telemetry so
-    the artifact survives Elyos and respects org constraints (key decisions, non-goals, sustainability).
+    the artifact survives Hee-Lee Oss and respects org constraints (key decisions, non-goals, sustainability).
 21. **Render-fidelity human check distinct from a11y check.** Separate gate for clipped glyphs / broken
     shaping / off-page text across paper×ink (pipeline step 6, gates, Success metrics).
 22. **Reviewer roles split by competency.** Native-speaker (translation), accessibility, and

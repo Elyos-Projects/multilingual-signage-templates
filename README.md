@@ -6,7 +6,7 @@ When someone walks into an unfamiliar clinic, an emergency shelter, or a new sch
 
 **Definition of shipped:** print-ready PDF (A4+Letter, colour+grayscale) plus editable source, (b) passing the a11y + render checks, (c) fully license-clean with an `ATTRIBUTIONS` bundle, and — for the outcome that actually matters — (d) **printed and deployed at a partner site and confirmed understood** b
 
-This is an **Elyos** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/elyos
+This is an **Hee-Lee Oss** good-deed project. Contributors pull a task, do it with their own coding agent, and open a PR. Platform: https://github.com/jdev1977/hee-lee-oss
 
 ## Plan
 - [PLAN.md](./PLAN.md) — robust enterprise plan (vision, architecture, roadmap, risks; includes an applied-improvements appendix + review sign-off)
@@ -15,8 +15,8 @@ This is an **Elyos** good-deed project. Contributors pull a task, do it with the
 
 ## Contribute
 ```bash
-elyos browse
-elyos next --repo Elyos-Projects/multilingual-signage-templates --no-fork
+hee-lee-oss browse
+hee-lee-oss next --repo Hee-Lee-Oss-Projects/multilingual-signage-templates --no-fork
 ```
 
 ## Licensing & review
